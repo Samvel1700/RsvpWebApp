@@ -1,0 +1,41 @@
+﻿@model RsvpWebApp.Models.GuestResponse;
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html Lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanks</title>
+</head>
+<body>
+    <div>
+
+        <h1>Thank you!, @Model.Name!</h1>
+
+        <p>
+            @if (Model.WillAttend == true)
+            {
+
+                @:We're looking forward to seeing you at the event.
+
+            }
+            else
+            {
+
+                @:Sorry you can't make it to the event.
+
+            }
+        </p>
+
+        <p>
+            Click
+            <a asp-action="ListResponses">here</a>
+            to see who is coming
+        </p>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,23 @@
+﻿@model IEnumerable<RsvpWebApp.Models.GuestResponse>;
+
+<h2>Here is the list of people attending the game.</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(var guest in Model)
+        {
+            <tr>
+                <th>@guest.Name</th>
+                <th>@guest.Email</th>
+                <th>@guest.Phone</th>
+            </tr>
+        }
+    </tbody>
+</table>
